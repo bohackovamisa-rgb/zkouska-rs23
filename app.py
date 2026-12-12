@@ -23,43 +23,64 @@ LS_KEY = "rs23_pokrok_v1"
 DNES = dt.date.today()
 VYCHOZI_KONEC = dt.date(2027, 4, 30)
 
-BARVY = {"A": "#4C6EF5", "B": "#E64980", "C": "#F08C00", "D": "#0CA678",
-         "E": "#7950F2", "F": "#2F9E44", "G": "#495057"}
+BARVY = {"A": ("#DCEBFA", "#2F5D8A"), "B": ("#F8E1E7", "#9C3D57"), "C": ("#FBEBD3", "#94601A"),
+         "D": ("#DDF1EA", "#2E7560"), "E": ("#E9E3F7", "#5B4697"), "F": ("#E3F0DC", "#47713A"),
+         "G": ("#E9E7E3", "#5A5650")}
 
 # ---------- vzhled ----------
 st.markdown("""
 <style>
-.block-container {padding-top: 1.2rem; padding-bottom: 4rem; max-width: 760px;}
-h1, h2, h3 {letter-spacing: -0.01em;}
-.karta {background: #fff; border: 1px solid #E9ECEF; border-radius: 16px;
-        padding: 1.1rem 1.25rem; margin: 0.4rem 0 0.9rem 0;
-        box-shadow: 0 1px 2px rgba(0,0,0,.04);}
-.hero {background: linear-gradient(135deg, #EDF2FF 0%, #F3F0FF 100%);
-       border: 1px solid #DBE4FF; border-radius: 20px; padding: 1.3rem 1.4rem; margin-bottom: 1rem;}
-.hero .nad {font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #5C7CFA; font-weight: 600;}
-.hero .tema {font-size: 1.35rem; font-weight: 700; line-height: 1.3; margin: .35rem 0 .2rem 0; color: #212529;}
-.stitek {display: inline-block; padding: .15rem .6rem; border-radius: 999px; font-size: .75rem;
-         font-weight: 600; color: #fff; margin-right: .35rem;}
-.cisla {display: flex; gap: .6rem; margin: .2rem 0 1rem 0;}
-.cislo {flex: 1; background: #fff; border: 1px solid #E9ECEF; border-radius: 14px; padding: .7rem .8rem; text-align: center;}
-.cislo b {display: block; font-size: 1.45rem; color: #212529;}
-.cislo span {font-size: .75rem; color: #868E96;}
-.kroky {display: flex; gap: .4rem; margin: .3rem 0 1rem 0;}
-.krok {flex: 1; text-align: center; font-size: .8rem; padding: .45rem .2rem; border-radius: 10px;
-       background: #F1F3F5; color: #868E96; font-weight: 600;}
-.krok.aktivni {background: #4C6EF5; color: #fff;}
-.krok.hotovy {background: #D3F9D8; color: #2B8A3E;}
-.otazka-kviz {font-size: 1.12rem; font-weight: 650; line-height: 1.4; margin: .2rem 0 .8rem 0;}
-.odp {border-radius: 12px; padding: .65rem .9rem; margin: .35rem 0; border: 1px solid #E9ECEF; background: #fff;}
-.odp.ok {background: #EBFBEE; border-color: #8CE99A;}
-.odp.spatne {background: #FFF5F5; border-color: #FFA8A8;}
-.vysvetleni {background: #F8F9FA; border-left: 4px solid #4C6EF5; border-radius: 8px; padding: .7rem .9rem; margin-top: .6rem; font-size: .93rem;}
-.bod {background: #fff; border: 1px solid #E9ECEF; border-radius: 12px; padding: .6rem .85rem; margin: .35rem 0;}
-.skryty {background: repeating-linear-gradient(45deg,#F8F9FA,#F8F9FA 8px,#F1F3F5 8px,#F1F3F5 16px);
-         color: transparent; border: 1px dashed #DEE2E6; border-radius: 12px; padding: .6rem .85rem; margin: .35rem 0;}
-.tlumene {color: #868E96; font-size: .85rem;}
-div[data-testid="stButton"] button {border-radius: 12px; min-height: 2.8rem;}
-div[data-testid="stExpander"] {border-radius: 14px;}
+:root {--hl: #3D8B83; --hl-tmava: #2F6F68; --hl-svetla: #E3F1EE; --pozadi: #FAF8F4; --text: #2B2D2F; --tlum: #8A8F94; --okraj: #E8E4DC;}
+.stApp {background: var(--pozadi);}
+header[data-testid="stHeader"] {background: transparent;}
+.block-container {padding-top: 3.6rem; padding-bottom: 4rem; max-width: 760px;}
+h1, h2, h3, h4 {color: var(--text); letter-spacing: -0.01em;}
+.karta {background: #fff; border: 1px solid var(--okraj); border-radius: 18px;
+        padding: 1.1rem 1.25rem; margin: 0.4rem 0 0.9rem 0; box-shadow: 0 2px 6px rgba(60,50,30,.04);}
+.hero {background: linear-gradient(135deg, #E3F1EE 0%, #F4F1E8 100%);
+       border: 1px solid #D4E7E2; border-radius: 22px; padding: 1.3rem 1.4rem; margin-bottom: 1rem;}
+.hero .nad {font-size: .78rem; text-transform: uppercase; letter-spacing: .09em; color: var(--hl); font-weight: 700;}
+.hero .tema {font-size: 1.35rem; font-weight: 700; line-height: 1.3; margin: .35rem 0 .3rem 0; color: var(--text);}
+.stitek {display: inline-block; padding: .15rem .65rem; border-radius: 999px; font-size: .74rem;
+         font-weight: 700; margin-right: .4rem;}
+.cisla {display: flex; gap: .6rem; margin: .2rem 0 1rem 0; flex-wrap: wrap;}
+.cislo {flex: 1 1 22%; min-width: 120px; background: #fff; border: 1px solid var(--okraj); border-radius: 16px;
+        padding: .75rem .8rem; text-align: center;}
+.cislo b {display: block; font-size: 1.45rem; color: var(--text);}
+.cislo span {font-size: .75rem; color: var(--tlum);}
+.kroky {display: flex; gap: .45rem; margin: .3rem 0 1rem 0;}
+.krok {flex: 1; text-align: center; font-size: .82rem; padding: .5rem .2rem; border-radius: 12px;
+       background: #EFEBE3; color: var(--tlum); font-weight: 600;}
+.krok.aktivni {background: var(--hl); color: #fff;}
+.krok.hotovy {background: var(--hl-svetla); color: var(--hl-tmava);}
+.otazka-kviz {font-size: 1.12rem; font-weight: 650; line-height: 1.4; margin: .2rem 0 .8rem 0; color: var(--text);}
+.odp {border-radius: 14px; padding: .7rem .95rem; margin: .35rem 0; border: 1px solid var(--okraj); background: #fff;}
+.odp.ok {background: #E6F4EA; border-color: #A8D5B5;}
+.odp.spatne {background: #FBEDEA; border-color: #EDB9AE;}
+.vysvetleni {background: #fff; border-left: 4px solid var(--hl); border-radius: 10px; padding: .75rem .95rem;
+             margin-top: .6rem; font-size: .93rem;}
+.bod {background: #fff; border: 1px solid var(--okraj); border-radius: 14px; padding: .6rem .85rem; margin: .35rem 0;}
+.skryty {background: repeating-linear-gradient(45deg,#F4F1EA,#F4F1EA 8px,#EFEBE3 8px,#EFEBE3 16px);
+         color: transparent; border: 1px dashed #DDD6C9; border-radius: 14px; padding: .6rem .85rem; margin: .35rem 0;}
+.tlumene {color: var(--tlum); font-size: .85rem;}
+/* tlačítka */
+div[data-testid="stButton"] button, div[data-testid="stFormSubmitButton"] button,
+div[data-testid="stDownloadButton"] button {border-radius: 14px; min-height: 2.8rem;
+        border: 1px solid var(--okraj); background: #fff; color: var(--text);}
+div[data-testid="stButton"] button:hover, div[data-testid="stFormSubmitButton"] button:hover {
+        border-color: var(--hl); color: var(--hl-tmava);}
+button[kind="primary"], button[data-testid="stBaseButton-primary"], button[kind="primaryFormSubmit"] {
+        background: var(--hl) !important; border-color: var(--hl) !important; color: #fff !important;}
+button[kind="primary"]:hover, button[data-testid="stBaseButton-primary"]:hover {
+        background: var(--hl-tmava) !important; border-color: var(--hl-tmava) !important;}
+/* menu, průběh, záložky */
+div[data-testid="stProgress"] div[role="progressbar"] > div > div {background-color: var(--hl) !important;}
+button[data-testid="stBaseButton-segmented_controlActive"] {background: var(--hl-svetla) !important;
+        color: var(--hl-tmava) !important; border-color: var(--hl) !important;}
+.stTabs [aria-selected="true"] {color: var(--hl-tmava) !important;}
+.stTabs [data-baseweb="tab-highlight"] {background-color: var(--hl) !important;}
+div[data-testid="stExpander"] details {border-radius: 14px; background: #fff; border-color: var(--okraj);}
+div[data-testid="stVerticalBlockBorderWrapper"] {background: #fff; border-radius: 16px;}
 </style>
 """, unsafe_allow_html=True)
 
@@ -101,7 +122,7 @@ def pismeno_bloku(c):
 def stitek(c):
     p = pismeno_bloku(c)
     nazev_bloku = PODLE_CISLA[c]["blok"].split("–", 1)[-1].strip()
-    return (f"<span class='stitek' style='background:{BARVY[p]}'>Blok {p}</span>"
+    return (f"<span class='stitek' style='background:{BARVY[p][0]};color:{BARVY[p][1]}'>Blok {p}</span>"
             f"<span class='tlumene'>{html.escape(nazev_bloku)}</span>")
 
 
