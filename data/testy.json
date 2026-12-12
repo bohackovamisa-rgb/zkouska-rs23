@@ -1,0 +1,1905 @@
+[
+{
+"tema": 1,
+"otazka": "Které vzdělávání školský zákon 561/2004 Sb. NEupravuje?",
+"moznosti": [
+"Vysokoškolské vzdělávání",
+"Vyšší odborné vzdělávání",
+"Předškolní vzdělávání",
+"Základní umělecké vzdělávání"
+],
+"vysvetleni": "Školský zákon upravuje regionální školství od MŠ po VOŠ a školská zařízení; vysoké školy mají vlastní zákon."
+},
+{
+"tema": 1,
+"otazka": "Kdo vydává rámcové vzdělávací programy (RVP)?",
+"moznosti": [
+"MŠMT",
+"Ředitel školy",
+"Krajský úřad",
+"Česká školní inspekce"
+],
+"vysvetleni": "RVP vydává MŠMT, ŠVP pak vydává ředitel školy v souladu s RVP."
+},
+{
+"tema": 1,
+"otazka": "Která část školského zákona upravuje ředitele a školskou radu?",
+"moznosti": [
+"§ 164–168",
+"§ 1–2",
+"§ 36–42",
+"§ 173–176"
+],
+"vysvetleni": "§ 164–166 ředitel, § 167–168 školská rada. § 173–176 je ČŠI, § 36 a násl. povinná školní docházka."
+},
+{
+"tema": 1,
+"otazka": "Jak se označuje velká novela školského zákona z roku 2025 (slučování malých škol, financování nepedagogů zřizovatelem)?",
+"moznosti": [
+"Zákon 267/2025 Sb.",
+"Zákon 239/2025 Sb.",
+"Zákon 183/2023 Sb.",
+"Zákon 120/2025 Sb."
+],
+"vysvetleni": "267/2025 je velká novela ŠZ; 239/2025 je odkladová novela (zápis, odklady); 120/2025 je flexinovela zákoníku práce."
+},
+{
+"tema": 2,
+"otazka": "Jaké postavení má Česká školní inspekce?",
+"moznosti": [
+"Správní úřad s celostátní působností podřízený MŠMT",
+"Samostatná složka krajského úřadu",
+"Poradní orgán vlády",
+"Organizační složka zřizovatele"
+],
+"vysvetleni": "ČŠI je správní úřad s celostátní působností, podřízený MŠMT (ŠZ § 173)."
+},
+{
+"tema": 2,
+"otazka": "Kdo je ústředním školním inspektorem?",
+"moznosti": [
+"Tomáš Zatloukal",
+"Robert Plaga",
+"Martin Beneš",
+"Štěpán Jílka"
+],
+"vysvetleni": "Ústředním školním inspektorem je Tomáš Zatloukal; Plaga je ministr, Beneš dětský ombudsman."
+},
+{
+"tema": 2,
+"otazka": "Do kdy může škola podat připomínky k inspekční zprávě?",
+"moznosti": [
+"Do 14 dnů od jejího převzetí",
+"Do 3 pracovních dnů",
+"Do 30 dnů",
+"Do 60 dnů"
+],
+"vysvetleni": "Připomínky k inspekční zprávě lze podat do 14 dnů; zpráva je veřejná."
+},
+{
+"tema": 2,
+"otazka": "Co ČŠI NEMŮŽE udělat sama?",
+"moznosti": [
+"Odvolat ředitele školy",
+"Navrhnout zřizovateli odvolání ředitele",
+"Navrhnout výmaz z rejstříku",
+"Prošetřit stížnost"
+],
+"vysvetleni": "ČŠI může odvolání ředitele jen navrhnout; odvolává zřizovatel."
+},
+{
+"tema": 3,
+"otazka": "Podle kterého zákona je MŠMT ústředním orgánem státní správy?",
+"moznosti": [
+"Kompetenční zákon 2/1969 Sb.",
+"Školský zákon 561/2004 Sb.",
+"Správní řád 500/2004 Sb.",
+"Zákon o obcích 128/2000 Sb."
+],
+"vysvetleni": "Postavení ministerstev upravuje kompetenční zákon 2/1969 Sb. (§ 7 pro MŠMT)."
+},
+{
+"tema": 3,
+"otazka": "Na jak dlouho se zpracovává dlouhodobý záměr vzdělávání a rozvoje vzdělávací soustavy ČR?",
+"moznosti": [
+"Na 4 roky",
+"Na 1 rok",
+"Na 6 let",
+"Na 10 let"
+],
+"vysvetleni": "Dlouhodobý záměr zpracovává MŠMT jednou za 4 roky (ŠZ § 9)."
+},
+{
+"tema": 3,
+"otazka": "Která organizace je přímo řízena MŠMT a zajišťuje společnou část maturity a jednotné přijímačky?",
+"moznosti": [
+"Cermat",
+"NPI ČR",
+"ČŠI",
+"Krajský úřad"
+],
+"vysvetleni": "Cermat zajišťuje přijímací zkoušky a společnou část maturity; NPI ČR metodickou podporu a DVPP."
+},
+{
+"tema": 3,
+"otazka": "Je metodický pokyn MŠMT právním předpisem?",
+"moznosti": [
+"Ne, je to doporučení, právně závazný není",
+"Ano, má sílu vyhlášky",
+"Ano, má sílu zákona",
+"Jen pro veřejné školy"
+],
+"vysvetleni": "Metodický pokyn není právní předpis; závazné jsou zákony, nařízení vlády a vyhlášky."
+},
+{
+"tema": 4,
+"otazka": "Která vyhláška upravuje vzdělávání žáků se speciálními vzdělávacími potřebami a nadaných?",
+"moznosti": [
+"Vyhláška 27/2016 Sb.",
+"Vyhláška 48/2005 Sb.",
+"Vyhláška 107/2005 Sb.",
+"Vyhláška 64/2005 Sb."
+],
+"vysvetleni": "27/2016 = SVP a nadaní; 48/2005 základní vzdělávání; 107/2005 stravování; 64/2005 evidence úrazů."
+},
+{
+"tema": 4,
+"otazka": "Které nařízení vlády stanoví rozsah přímé pedagogické činnosti?",
+"moznosti": [
+"NV 75/2005 Sb.",
+"NV 341/2017 Sb.",
+"NV 222/2010 Sb.",
+"NV 211/2010 Sb."
+],
+"vysvetleni": "75/2005 přímá činnost, 341/2017 platy, 222/2010 katalog prací, 211/2010 soustava oborů."
+},
+{
+"tema": 4,
+"otazka": "Jaké je správné pořadí právní síly předpisů?",
+"moznosti": [
+"Zákon → nařízení vlády → vyhláška → vnitřní předpis",
+"Vyhláška → zákon → nařízení vlády → vnitřní předpis",
+"Nařízení vlády → zákon → vyhláška → vnitřní předpis",
+"Vnitřní předpis → vyhláška → zákon"
+],
+"vysvetleni": "Nad zákony stojí Ústava, Listina a mezinárodní smlouvy; pod nimi nařízení vlády a vyhlášky, nejníž vnitřní předpisy školy."
+},
+{
+"tema": 4,
+"otazka": "Která vyhláška upravuje předškolní vzdělávání?",
+"moznosti": [
+"Vyhláška 14/2005 Sb.",
+"Vyhláška 13/2005 Sb.",
+"Vyhláška 16/2005 Sb.",
+"Vyhláška 72/2005 Sb."
+],
+"vysvetleni": "14/2005 předškolní, 13/2005 střední vzdělávání, 16/2005 organizace školního roku, 72/2005 poradenské služby."
+},
+{
+"tema": 5,
+"otazka": "Jaký je vztah zákona o pedagogických pracovnících k zákoníku práce?",
+"moznosti": [
+"Je zvláštním předpisem a má přednost tam, kde stanoví odchylky",
+"Je obecným předpisem, zákoník práce má přednost",
+"Zcela nahrazuje zákoník práce",
+"Platí jen pro soukromé školy"
+],
+"vysvetleni": "ZoPP je lex specialis; kde mlčí, použije se zákoník práce."
+},
+{
+"tema": 5,
+"otazka": "Kolik hodin přímé pedagogické činnosti nad stanovený rozsah může ředitel pedagogovi nařídit?",
+"moznosti": [
+"Nejvýše 4 hodiny týdně",
+"Nejvýše 8 hodin týdně",
+"Nejvýše 2 hodiny týdně",
+"Neomezeně"
+],
+"vysvetleni": "Nadúvazkové (přespočetné) hodiny lze nařídit max. 4 týdně, další jen dohodou (ZoPP § 23)."
+},
+{
+"tema": 5,
+"otazka": "Jak dlouho musí nejméně trvat pracovní poměr pedagoga na dobu určitou (bez výjimek)?",
+"moznosti": [
+"12 měsíců",
+"6 měsíců",
+"3 roky",
+"Minimum neexistuje"
+],
+"vysvetleni": "ZoPP § 23a: min. 12 měsíců; výjimky jsou zástup za překážku v práci a nekvalifikovaný pedagog."
+},
+{
+"tema": 5,
+"otazka": "Kolik pracovních dnů volna na samostudium má pedagog za školní rok?",
+"moznosti": [
+"12 pracovních dnů",
+"5 pracovních dnů",
+"20 pracovních dnů",
+"8 týdnů"
+],
+"vysvetleni": "ZoPP § 24: 12 pracovních dnů samostudia (8 týdnů je dovolená)."
+},
+{
+"tema": 5,
+"otazka": "Co NEPATŘÍ mezi předpoklady pro výkon činnosti pedagoga podle § 3 ZoPP?",
+"moznosti": [
+"Vysokoškolský titul Mgr.",
+"Bezúhonnost",
+"Zdravotní způsobilost",
+"Znalost českého jazyka"
+],
+"vysvetleni": "Předpoklady: svéprávnost, odborná kvalifikace (ne nutně Mgr.), bezúhonnost, zdravotní způsobilost, znalost češtiny."
+},
+{
+"tema": 6,
+"otazka": "Kolik stupňů podpůrných opatření rozlišuje školský zákon?",
+"moznosti": [
+"5",
+"3",
+"4",
+"6"
+],
+"vysvetleni": "ŠZ § 16 rozlišuje 5 stupňů podpůrných opatření."
+},
+{
+"tema": 6,
+"otazka": "Které rozhodnutí Evropského soudu pro lidská práva se týkalo segregace romských dětí v ČR?",
+"moznosti": [
+"D. H. a ostatní proti ČR (2007)",
+"Konečná proti ČR",
+"Sejdić a Finci proti BiH",
+"Oršuš proti Chorvatsku"
+],
+"vysvetleni": "D. H. a ostatní proti ČR (2007) – umisťování romských dětí do zvláštních škol."
+},
+{
+"tema": 6,
+"otazka": "Která vyhláška upravuje poskytování poradenských služeb ve školách a ŠPZ?",
+"moznosti": [
+"Vyhláška 72/2005 Sb.",
+"Vyhláška 27/2016 Sb.",
+"Vyhláška 14/2005 Sb.",
+"Vyhláška 317/2005 Sb."
+],
+"vysvetleni": "72/2005 = poradenství (ŠPZ i školní poradenské pracoviště)."
+},
+{
+"tema": 7,
+"otazka": "Který předpis má přednost, upravují-li školský zákon a správní řád věc odlišně?",
+"moznosti": [
+"Školský zákon jako zvláštní předpis",
+"Správní řád jako obecný předpis",
+"Ten, který je novější",
+"O tom rozhoduje krajský úřad"
+],
+"vysvetleni": "ŠZ je lex specialis, správní řád se použije subsidiárně; jeho základní zásady platí vždy."
+},
+{
+"tema": 7,
+"otazka": "Jaká je lhůta pro odvolání proti nepřijetí na střední školu?",
+"moznosti": [
+"3 pracovní dny",
+"15 dnů",
+"30 dnů",
+"8 dnů"
+],
+"vysvetleni": "Obecně 15 dnů, u přijímacího řízení na SŠ jen 3 pracovní dny."
+},
+{
+"tema": 7,
+"otazka": "Kdo je podle Nejvyššího správního soudu správním orgánem v řízení podle ŠZ?",
+"moznosti": [
+"Škola (ředitel jedná jejím jménem)",
+"Ředitel osobně",
+"Zřizovatel",
+"Pedagogická rada"
+],
+"vysvetleni": "Podle NSS rozhoduje škola; správně tedy „Škola XY rozhodla“."
+},
+{
+"tema": 7,
+"otazka": "Na který krok lektorka upozorňovala jako na nejčastější důvod, proč kraj rozhodnutí vrátí?",
+"moznosti": [
+"Nedání možnosti seznámit se s podklady a vyjádřit se",
+"Chybějící razítko",
+"Rozhodnutí na dvou stranách",
+"Podpis zástupce ředitele"
+],
+"vysvetleni": "Před vydáním rozhodnutí musí mít účastník možnost seznámit se se spisem a vyjádřit se."
+},
+{
+"tema": 7,
+"otazka": "Je výčet rozhodnutí ve správním řízení v ŠZ § 165 odst. 2 uzavřený?",
+"moznosti": [
+"Ne, je příkladný – rozhoduje, zda jde o práva a povinnosti osoby",
+"Ano, jiná rozhodnutí nejsou správní",
+"Ano, ale jen pro ZŠ",
+"Platí jen pro zamítnutí"
+],
+"vysvetleni": "NSS: rozhoduje-li škola o právech a povinnostech, jde o správní řízení, i když případ není ve výčtu."
+},
+{
+"tema": 8,
+"otazka": "Kolik let trvá povinná školní docházka?",
+"moznosti": [
+"9 let",
+"10 let",
+"8 let",
+"Do 15 let věku"
+],
+"vysvetleni": "Povinná školní docházka trvá 9 let, nejdéle do konce školního roku, v němž žák dosáhne 17 let."
+},
+{
+"tema": 8,
+"otazka": "Kolikrát a z jakého důvodu lze podle odkladové novely odložit povinnou školní docházku?",
+"moznosti": [
+"Jen jednou a jen ze zdravotních důvodů",
+"Dvakrát, z jakéhokoli důvodu",
+"Jednou, z důvodu nezralosti i na žádost rodiče",
+"Neomezeně, na doporučení ŠPZ"
+],
+"vysvetleni": "Odkladová novela 239/2025 omezila odklad na jeden a jen ze zdravotních důvodů."
+},
+{
+"tema": 8,
+"otazka": "Komu škola oznamuje zanedbávání školní docházky, nepomohou-li pohovor a výchovná komise?",
+"moznosti": [
+"Orgánu sociálně-právní ochrany dětí (OSPOD)",
+"České školní inspekci",
+"Krajskému úřadu",
+"Zdravotní pojišťovně"
+],
+"vysvetleni": "Postup: pohovor → výchovná komise → OSPOD → případně Policie (§ 201 trestního zákoníku)."
+},
+{
+"tema": 9,
+"otazka": "Kolik týdnů dovolené má pedagogický pracovník?",
+"moznosti": [
+"8 týdnů, i na soukromé škole",
+"5 týdnů",
+"8 týdnů jen ve veřejné škole",
+"6 týdnů"
+],
+"vysvetleni": "Pedagog má 8 týdnů bez ohledu na zřizovatele; nepedagog ve veřejné škole 5, v soukromé 4."
+},
+{
+"tema": 9,
+"otazka": "Odkdy běží výpovědní doba po flexinovele (od 1. 6. 2025)?",
+"moznosti": [
+"Ode dne doručení výpovědi",
+"Od prvního dne následujícího měsíce",
+"Od podpisu výpovědi",
+"Od 1. dne následujícího týdne"
+],
+"vysvetleni": "Od 1. 6. 2025 běží výpovědní doba ode dne doručení."
+},
+{
+"tema": 9,
+"otazka": "Jak dlouhá je výpovědní doba při výpovědi podle § 52 písm. f), g), h)?",
+"moznosti": [
+"1 měsíc",
+"2 měsíce",
+"3 měsíce",
+"15 dnů"
+],
+"vysvetleni": "Flexinovela zkrátila výpovědní dobu u těchto důvodů na 1 měsíc; jinak 2 měsíce."
+},
+{
+"tema": 9,
+"otazka": "Kolik výtek musí zaměstnanec dostat před výpovědí podle § 52 písm. g)?",
+"moznosti": [
+"Zákon počet neurčuje; výtka musí obsahovat upozornění na možnost výpovědi",
+"Přesně tři",
+"Nejméně dvě",
+"Jednu, vždy do 30 dnů"
+],
+"vysvetleni": "Počet výtek zákon neurčuje; bez upozornění na možnost výpovědi to není výtka."
+},
+{
+"tema": 9,
+"otazka": "Kolik dovolené může pedagog na svou žádost převést do dalšího roku?",
+"moznosti": [
+"Nejvýše 2 týdny (část nad 6 týdnů)",
+"Celých 8 týdnů",
+"4 týdny",
+"Nic"
+],
+"vysvetleni": "ZP § 218 odst. 2: u pedagogů lze na žádost převést část přesahující 6 týdnů."
+},
+{
+"tema": 9,
+"otazka": "Smí ředitel nařídit suplování pedagogovi se zkráceným úvazkem?",
+"moznosti": [
+"Ne, jen po dohodě",
+"Ano, max. 4 hodiny týdně",
+"Ano, neomezeně",
+"Ano, ale jen v MŠ"
+],
+"vysvetleni": "Při zkráceném úvazku nelze nadúvazkové hodiny nařídit; přímá činnost „sežere“ nepřímou."
+},
+{
+"tema": 10,
+"otazka": "Které tři náležitosti musí obsahovat pracovní smlouva?",
+"moznosti": [
+"Druh práce, místo výkonu práce, den nástupu",
+"Druh práce, plat, zkušební dobu",
+"Místo výkonu, dobu určitou, plat",
+"Den nástupu, úvazek, dovolenou"
+],
+"vysvetleni": "ZP § 34 odst. 1: druh práce, místo výkonu práce, den nástupu do práce."
+},
+{
+"tema": 10,
+"otazka": "Kdy nejpozději lze sjednat zkušební dobu?",
+"moznosti": [
+"Nejpozději v den vzniku pracovního poměru, písemně",
+"Do konce prvního měsíce",
+"Kdykoli během pracovního poměru",
+"Do 14 dnů od nástupu"
+],
+"vysvetleni": "Zkušební dobu nelze sjednat po vzniku pracovního poměru."
+},
+{
+"tema": 10,
+"otazka": "Jak dlouhá může být zkušební doba u vedoucího zaměstnance?",
+"moznosti": [
+"Nejvýše 8 měsíců",
+"Nejvýše 4 měsíce",
+"Nejvýše 6 měsíců",
+"Nejvýše 3 měsíce"
+],
+"vysvetleni": "Po novele 2025: běžně max. 4 měsíce, u vedoucích max. 8, vždy max. polovina doby určité."
+},
+{
+"tema": 10,
+"otazka": "Co se stane, začne-li zaměstnanec pracovat bez písemné smlouvy?",
+"moznosti": [
+"Pracovní poměr vznikne, ale na dobu neurčitou a bez zkušební doby",
+"Pracovní poměr nevznikne",
+"Vznikne dohoda o provedení práce",
+"Vznikne na dobu určitou 12 měsíců"
+],
+"vysvetleni": "Lektorka: poměr vznikne, zaměstnavatel přijde o zkušební dobu i dobu určitou a hrozí mu pokuta."
+},
+{
+"tema": 10,
+"otazka": "Proč se do pracovní smlouvy nedává plat ani platový výměr jako příloha?",
+"moznosti": [
+"Obsah smlouvy nelze jednostranně měnit",
+"Je to zakázáno GDPR",
+"Plat musí schválit zřizovatel",
+"Příloha je neplatná"
+],
+"vysvetleni": "Co je ve smlouvě (i v příloze), lze měnit jen dohodou; plat se určuje platovým výměrem."
+},
+{
+"tema": 10,
+"otazka": "Kolikrát lze opakovat pracovní poměr na dobu určitou u nepedagoga?",
+"moznosti": [
+"Dvakrát (celkem 3 smlouvy, max. 9 let)",
+"Neomezeně",
+"Jednou",
+"Pětkrát"
+],
+"vysvetleni": "ZP § 39: max. 3 roky jedna smlouva, nejvýše 2 opakování, celkem 9 let."
+},
+{
+"tema": 11,
+"otazka": "Který zákon upravuje kolektivní vyjednávání?",
+"moznosti": [
+"Zákon 2/1991 Sb.",
+"Zákon 251/2005 Sb.",
+"Zákon 435/2004 Sb.",
+"Zákon 198/2009 Sb."
+],
+"vysvetleni": "2/1991 kolektivní vyjednávání, 251/2005 inspekce práce, 435/2004 zaměstnanost, 198/2009 antidiskriminační."
+},
+{
+"tema": 11,
+"otazka": "Kdo kontroluje dodržování zákoníku práce ve škole?",
+"moznosti": [
+"Inspektorát práce",
+"Česká školní inspekce",
+"Krajská hygienická stanice",
+"Úřad práce"
+],
+"vysvetleni": "Kontrolu pracovněprávních předpisů provádí inspekce práce podle zákona 251/2005 Sb."
+},
+{
+"tema": 11,
+"otazka": "Který zákon chrání zaměstnance, kteří oznamují protiprávní jednání?",
+"moznosti": [
+"Zákon 171/2023 Sb. o ochraně oznamovatelů",
+"Zákon 106/1999 Sb.",
+"Zákon 110/2019 Sb.",
+"Zákon 2/1991 Sb."
+],
+"vysvetleni": "171/2023 = whistleblowing (ochrana oznamovatelů)."
+},
+{
+"tema": 12,
+"otazka": "Kde je upravena odpovědnost zaměstnance za škodu?",
+"moznosti": [
+"V zákoníku práce, části jedenácté",
+"V občanském zákoníku",
+"Ve školském zákoně",
+"V zákoně o pedagogických pracovnících"
+],
+"vysvetleni": "Pracovněprávní odpovědnost za škodu upravuje ZP § 248 a násl."
+},
+{
+"tema": 12,
+"otazka": "Kolik může zaměstnavatel požadovat při škodě způsobené z nedbalosti?",
+"moznosti": [
+"Nejvýše 4,5násobek průměrného měsíčního výdělku",
+"Celou škodu bez omezení",
+"Nejvýše 1násobek výdělku",
+"Nejvýše 10 000 Kč"
+],
+"vysvetleni": "Limit 4,5násobku neplatí při úmyslu, opilosti či návykových látkách."
+},
+{
+"tema": 12,
+"otazka": "Může zaměstnavatel uložit zaměstnanci pokutu za porušení povinností?",
+"moznosti": [
+"Ne, pokuty zákoník práce zakazuje",
+"Ano, do výše 10 % platu",
+"Ano, se souhlasem odborů",
+"Ano, rozhodnutím ředitele"
+],
+"vysvetleni": "Peněžní sankce jsou zakázány; lze dát výtku, výpověď nebo snížit osobní příplatek s odůvodněním."
+},
+{
+"tema": 12,
+"otazka": "Jak odpovídá škola žákům za škodu (úraz) při vyučování?",
+"moznosti": [
+"Objektivně – nemůže se zprostit odpovědnosti",
+"Jen při prokázaném zavinění učitele",
+"Vůbec, odpovídá pojišťovna",
+"Jen u žáků SŠ"
+],
+"vysvetleni": "ZP § 391 – odpovědnost školy vůči žákům je objektivní; škola pak může uplatnit regres."
+},
+{
+"tema": 13,
+"otazka": "Kdo nese důkazní břemeno v soudním sporu o diskriminaci?",
+"moznosti": [
+"Žalovaný (škola) musí prokázat, že nediskriminoval",
+"Žalobce musí vše prokázat",
+"Soud sám",
+"Ombudsman"
+],
+"vysvetleni": "Přenesené důkazní břemeno (OSŘ § 133a)."
+},
+{
+"tema": 13,
+"otazka": "Který zákon definuje přímou a nepřímou diskriminaci, obtěžování a pronásledování?",
+"moznosti": [
+"Antidiskriminační zákon 198/2009 Sb.",
+"Školský zákon",
+"Zákoník práce",
+"Zákon 106/1999 Sb."
+],
+"vysvetleni": "Formy diskriminace vymezuje antidiskriminační zákon 198/2009 Sb."
+},
+{
+"tema": 13,
+"otazka": "Kdo je dětským ombudsmanem?",
+"moznosti": [
+"Martin Beneš",
+"Tomáš Zatloukal",
+"Stanislav Křeček",
+"Štěpán Jílka"
+],
+"vysvetleni": "Dětský ombudsman (zástupce veřejného ochránce práv pro děti) je Martin Beneš."
+},
+{
+"tema": 14,
+"otazka": "Které podpůrné opatření může škola poskytnout bez doporučení ŠPZ?",
+"moznosti": [
+"PO 1. stupně (plán pedagogické podpory)",
+"PO 2. stupně",
+"Asistenta pedagoga",
+"IVP na doporučení"
+],
+"vysvetleni": "PO 1. stupně (PLPP) zavádí škola sama; 2.–5. stupeň jen na doporučení ŠPZ."
+},
+{
+"tema": 14,
+"otazka": "Po jaké době se vyhodnocuje plán pedagogické podpory?",
+"moznosti": [
+"Nejpozději po 3 měsících",
+"Po 1 měsíci",
+"Po roce",
+"Na konci pololetí"
+],
+"vysvetleni": "PLPP se vyhodnotí nejpozději po 3 měsících; nestačí-li, škola doporučí vyšetření v ŠPZ."
+},
+{
+"tema": 14,
+"otazka": "Co je kromě doporučení ŠPZ podmínkou poskytnutí PO 2.–5. stupně?",
+"moznosti": [
+"Informovaný souhlas zákonného zástupce (zletilého žáka)",
+"Souhlas zřizovatele",
+"Souhlas ČŠI",
+"Rozhodnutí krajského úřadu"
+],
+"vysvetleni": "Bez informovaného souhlasu nelze PO 2.–5. stupně poskytnout (ŠZ § 16)."
+},
+{
+"tema": 14,
+"otazka": "Kdo ve škole typicky koordinuje poskytování podpůrných opatření?",
+"moznosti": [
+"Výchovný poradce",
+"Školník",
+"Předseda školské rady",
+"Metodik ICT"
+],
+"vysvetleni": "Koordinaci PO má obvykle výchovný poradce ve spolupráci se ŠPZ."
+},
+{
+"tema": 15,
+"otazka": "Kdo ve škole zpracovává a vyhodnocuje preventivní program?",
+"moznosti": [
+"Školní metodik prevence",
+"Výchovný poradce",
+"Školní psycholog",
+"Ředitel ŠPZ"
+],
+"vysvetleni": "Preventivní program a rizikové chování má na starosti školní metodik prevence."
+},
+{
+"tema": 15,
+"otazka": "Která činnost je typická pro výchovného poradce?",
+"moznosti": [
+"Kariérové poradenství a péče o žáky se SVP",
+"Krizová intervence a psychodiagnostika",
+"Reedukace poruch učení",
+"Revize elektroinstalace"
+],
+"vysvetleni": "Psycholog = diagnostika a krizová intervence; speciální pedagog = reedukace; VP = kariérové poradenství a SVP."
+},
+{
+"tema": 15,
+"otazka": "Která vyhláška (a příloha) popisuje standardní činnosti školního poradenského pracoviště?",
+"moznosti": [
+"Vyhláška 72/2005 Sb., příloha 3",
+"Vyhláška 27/2016 Sb., příloha 1",
+"Vyhláška 48/2005 Sb.",
+"Vyhláška 14/2005 Sb."
+],
+"vysvetleni": "Standardní činnosti VP, ŠMP, psychologa a speciálního pedagoga jsou v příloze 3 vyhlášky 72/2005."
+},
+{
+"tema": 16,
+"otazka": "Které ustanovení ŠZ umožňuje přeřadit mimořádně nadaného žáka do vyššího ročníku?",
+"moznosti": [
+"§ 17",
+"§ 16",
+"§ 20",
+"§ 41"
+],
+"vysvetleni": "ŠZ § 17 – vzdělávání nadaných, přeřazení do vyššího ročníku bez absolvování předchozího."
+},
+{
+"tema": 16,
+"otazka": "Co je akcelerace?",
+"moznosti": [
+"Rychlejší postup učivem (např. přeskočení ročníku)",
+"Obohacení učiva do šířky",
+"Snížení nároků",
+"Pobyt v zahraničí"
+],
+"vysvetleni": "Akcelerace = rychlejší postup; obohacování (enrichment) = rozšíření do šířky a hloubky."
+},
+{
+"tema": 16,
+"otazka": "Kdo identifikuje mimořádné nadání žáka pro účely podpůrných opatření?",
+"moznosti": [
+"Školské poradenské zařízení",
+"Třídní učitel sám",
+"Zřizovatel",
+"ČŠI"
+],
+"vysvetleni": "Mimořádné nadání zjišťuje ŠPZ; škola pak může zpracovat IVP."
+},
+{
+"tema": 17,
+"otazka": "Kdo zpracovává třídní vzdělávací program (TVP) v MŠ?",
+"moznosti": [
+"Učitelka třídy",
+"Ředitel",
+"MŠMT",
+"Zřizovatel"
+],
+"vysvetleni": "RVP PV (MŠMT) → ŠVP PV (ředitel) → TVP (učitelka)."
+},
+{
+"tema": 17,
+"otazka": "Odkdy je revidovaný RVP PV povinný?",
+"moznosti": [
+"Od 1. 9. 2027",
+"Od 1. 9. 2026",
+"Od 1. 9. 2028",
+"Od 1. 1. 2027"
+],
+"vysvetleni": "Po odkladu o rok platí revidovaný RVP PV povinně od 1. 9. 2027."
+},
+{
+"tema": 18,
+"otazka": "Od kolika let je předškolní vzdělávání povinné?",
+"moznosti": [
+"Od 5 let",
+"Od 3 let",
+"Od 4 let",
+"Od 6 let"
+],
+"vysvetleni": "Povinné předškolní vzdělávání od počátku školního roku po dosažení 5 let."
+},
+{
+"tema": 18,
+"otazka": "V jakém rozsahu se plní povinné předškolní vzdělávání ve škole?",
+"moznosti": [
+"4 hodiny denně v pracovních dnech",
+"2 hodiny denně",
+"Celý den",
+"3 dny v týdnu"
+],
+"vysvetleni": "Povinné PV = 4 souvislé hodiny denně, nepovinné ve dnech školních prázdnin."
+},
+{
+"tema": 18,
+"otazka": "Kolik nejvýše dětí může mít třída MŠ?",
+"moznosti": [
+"24",
+"20",
+"28",
+"30"
+],
+"vysvetleni": "Vyhl. 14/2005: třída MŠ max. 24 dětí (výjimku může povolit zřizovatel)."
+},
+{
+"tema": 19,
+"otazka": "Čím by měl začínat reflektivní rozhovor po hospitaci?",
+"moznosti": [
+"Sebehodnocením učitele",
+"Seznamem chyb",
+"Hodnocením od ředitele",
+"Podpisem záznamu"
+],
+"vysvetleni": "Hospitace jako podpora: plán → pozorování → reflektivní rozhovor (nejdřív sebehodnocení) → následnost."
+},
+{
+"tema": 19,
+"otazka": "Co je hlavním prostředkem vzdělávání v MŠ?",
+"moznosti": [
+"Hra a prožitkové učení",
+"Frontální výuka",
+"Domácí úkoly",
+"Testování"
+],
+"vysvetleni": "PV staví na hře, prožitku a integrovaných blocích; hodnocení je formativní."
+},
+{
+"tema": 20,
+"otazka": "Kdo je žák s odlišným mateřským jazykem (OMJ)?",
+"moznosti": [
+"Žák, jehož mateřštinou není čeština, bez ohledu na občanství",
+"Jen cizinec bez českého občanství",
+"Žák s poruchou řeči",
+"Žák národnostní menšiny s výukou v jejím jazyce"
+],
+"vysvetleni": "OMJ se posuzuje podle jazyka, ne podle občanství – může jít i o českého občana."
+},
+{
+"tema": 20,
+"otazka": "Kdo je cizinec?",
+"moznosti": [
+"Osoba, která není státním občanem ČR",
+"Každý žák s OMJ",
+"Osoba s trvalým pobytem v zahraničí",
+"Příslušník národnostní menšiny"
+],
+"vysvetleni": "Cizinec = není občan ČR; menšinou se rozumí společenství občanů ČR (zákon 273/2001)."
+},
+{
+"tema": 20,
+"otazka": "Které ustanovení ŠZ upravuje vzdělávání v jazyce národnostní menšiny?",
+"moznosti": [
+"§ 14",
+"§ 20",
+"§ 16",
+"§ 30"
+],
+"vysvetleni": "ŠZ § 14 – vzdělávání příslušníků národnostních menšin."
+},
+{
+"tema": 21,
+"otazka": "Který paragraf ŠZ upravuje přístup cizinců ke vzdělávání?",
+"moznosti": [
+"§ 20",
+"§ 14",
+"§ 17",
+"§ 41"
+],
+"vysvetleni": "ŠZ § 20 – vzdělávání cizinců."
+},
+{
+"tema": 21,
+"otazka": "Mají cizinci přístup k základnímu vzdělávání bez ohledu na pobytový status?",
+"moznosti": [
+"Ano, k základnímu vzdělávání vždy",
+"Ne, jen s trvalým pobytem",
+"Jen se souhlasem MV",
+"Jen občané EU"
+],
+"vysvetleni": "K ZŠ mají přístup všichni; k SŠ a VOŠ při oprávněném pobytu."
+},
+{
+"tema": 21,
+"otazka": "Je neznalost češtiny sama o sobě důvodem k podpůrným opatřením?",
+"moznosti": [
+"Ne, řeší se jazykovou přípravou",
+"Ano, vždy PO 3. stupně",
+"Ano, PO 1. stupně automaticky",
+"Ano, IVP povinně"
+],
+"vysvetleni": "Neznalost češtiny sama není SVP; existuje bezplatná jazyková příprava."
+},
+{
+"tema": 22,
+"otazka": "Odkdy je revidovaný RVP ZV povinný v 1. a 6. ročníku?",
+"moznosti": [
+"Od 1. 9. 2028",
+"Od 1. 9. 2027",
+"Od 1. 9. 2026",
+"Od 1. 9. 2030"
+],
+"vysvetleni": "Náběh od 1. 9. 2028 v 1. a 6. ročníku, ve všech ročnících od 2032."
+},
+{
+"tema": 22,
+"otazka": "Od kterého ročníku nejpozději se podle revidovaného RVP ZV vyučuje angličtina?",
+"moznosti": [
+"Nejpozději od 3. ročníku",
+"Povinně od 1. ročníku",
+"Od 5. ročníku",
+"Od 6. ročníku"
+],
+"vysvetleni": "Po změně z 8/2026 se AJ zavádí nejpozději od 3. ročníku."
+},
+{
+"tema": 22,
+"otazka": "Kolik ročníků a stupňů má základní vzdělávání?",
+"moznosti": [
+"9 ročníků, 2 stupně",
+"10 ročníků, 2 stupně",
+"9 ročníků, 3 stupně",
+"8 ročníků, 2 stupně"
+],
+"vysvetleni": "ZŠ = 9 ročníků (1.–5. první stupeň, 6.–9. druhý stupeň)."
+},
+{
+"tema": 23,
+"otazka": "Které jsou stupně středního vzdělání?",
+"moznosti": [
+"Střední, střední s výučním listem, střední s maturitní zkouškou",
+"Nižší, vyšší, odborné",
+"Základní, střední, vyšší",
+"Učňovské a gymnaziální"
+],
+"vysvetleni": "ŠZ § 58."
+},
+{
+"tema": 23,
+"otazka": "Ze kterých částí se skládá maturitní zkouška?",
+"moznosti": [
+"Ze společné a profilové části",
+"Z písemné a ústní části",
+"Ze státní a školní části",
+"Z teoretické a praktické části"
+],
+"vysvetleni": "Společnou část zadává Cermat, profilovou škola."
+},
+{
+"tema": 23,
+"otazka": "Které nařízení vlády stanoví soustavu oborů vzdělání?",
+"moznosti": [
+"NV 211/2010 Sb.",
+"NV 75/2005 Sb.",
+"NV 222/2010 Sb.",
+"NV 341/2017 Sb."
+],
+"vysvetleni": "Soustava oborů vzdělání v základním, středním a vyšším odborném vzdělávání = NV 211/2010."
+},
+{
+"tema": 24,
+"otazka": "Jak se ukončuje vzdělávání na VOŠ?",
+"moznosti": [
+"Absolutoriem, získá se titul DiS.",
+"Maturitou",
+"Státní závěrečnou zkouškou, titul Bc.",
+"Závěrečnou zkouškou s výučním listem"
+],
+"vysvetleni": "Absolutorium → diplomovaný specialista (DiS.)."
+},
+{
+"tema": 24,
+"otazka": "Jak dlouho obvykle trvá vzdělávání na VOŠ v denní formě?",
+"moznosti": [
+"3 roky",
+"2 roky",
+"4 roky",
+"5 let"
+],
+"vysvetleni": "VOŠ obvykle 3 roky (zdravotnické obory až 3,5)."
+},
+{
+"tema": 24,
+"otazka": "Kterou oblast umění konzervatoř NEvyučuje?",
+"moznosti": [
+"Výtvarné umění",
+"Hudbu",
+"Tanec",
+"Hudebně dramatické umění"
+],
+"vysvetleni": "Konzervatoř: hudba, tanec, zpěv, hudebně dramatické umění."
+},
+{
+"tema": 25,
+"otazka": "Čím je rada školské právnické osoby?",
+"moznosti": [
+"Orgánem ŠPO (vedle ředitele) – není to školská rada",
+"Jiný název pro školskou radu",
+"Poradním orgánem ředitele",
+"Orgánem zřizovatele obce"
+],
+"vysvetleni": "Nezaměňovat: rada ŠPO (§ 130, 132) ≠ školská rada (§ 167)."
+},
+{
+"tema": 25,
+"otazka": "Co se stane s majetkovým jednáním ŠPO, k němuž chyběl předchozí souhlas rady (kde ho zákon vyžaduje)?",
+"moznosti": [
+"Je neplatné",
+"Je platné, rada jen projednává",
+"Musí ho schválit ČŠI",
+"Je platné po 30 dnech"
+],
+"vysvetleni": "Bez předchozího souhlasu rady je takové právní jednání neplatné."
+},
+{
+"tema": 26,
+"otazka": "Kdo tvoří pedagogickou radu?",
+"moznosti": [
+"Všichni pedagogičtí pracovníci školy",
+"Zástupci rodičů, žáků a pedagogů po třetinách",
+"Vedení školy",
+"Zřizovatel a ředitel"
+],
+"vysvetleni": "ŠZ § 164 odst. 2 – poradní orgán ředitele, členy jsou všichni pedagogové."
+},
+{
+"tema": 26,
+"otazka": "Je ředitel vázán stanoviskem pedagogické rady?",
+"moznosti": [
+"Ne, je povinen k němu přihlédnout",
+"Ano, vždy",
+"Ano, u klasifikace",
+"Ano, pokud hlasovaly dvě třetiny"
+],
+"vysvetleni": "Pedagogická rada je poradní; ředitel přihlédne, rozhoduje sám."
+},
+{
+"tema": 27,
+"otazka": "Do kdy musí správní orgán vyřídit stížnost podle § 175 správního řádu?",
+"moznosti": [
+"Do 60 dnů od doručení",
+"Do 15 dnů",
+"Do 30 dnů",
+"Do 90 dnů"
+],
+"vysvetleni": "Stížnost se vyřizuje do 60 dnů ode dne doručení."
+},
+{
+"tema": 27,
+"otazka": "Jak se postupuje, podá-li někdo stížnost ústně?",
+"moznosti": [
+"Sepíše se o ní záznam",
+"Odmítne se, musí být písemná",
+"Postoupí se ČŠI",
+"Řeší se jen přes datovou schránku"
+],
+"vysvetleni": "Stížnost lze podat i ústně; pořídí se záznam."
+},
+{
+"tema": 27,
+"otazka": "Čemu slouží stížnost podle správního řádu?",
+"moznosti": [
+"Nevhodnému chování úřední osoby nebo průtahům, ne ke změně rozhodnutí",
+"Ke změně rozhodnutí ředitele",
+"Jako odvolání",
+"K podání žaloby"
+],
+"vysvetleni": "Stížnost ≠ odvolání; proti rozhodnutí slouží odvolání."
+},
+{
+"tema": 28,
+"otazka": "Komu ČŠI sdělí výsledek prošetření stížnosti na školu?",
+"moznosti": [
+"Stěžovateli a zřizovateli (zřizovatel přijímá opatření)",
+"Jen ministrovi",
+"Jen škole",
+"Krajskému soudu"
+],
+"vysvetleni": "ČŠI šetří, ale „neřeší“ – výsledek předá; opatření přijímá škola a zřizovatel."
+},
+{
+"tema": 28,
+"otazka": "Může zřizovatel změnit správní rozhodnutí ředitele?",
+"moznosti": [
+"Ne, odvolacím orgánem je krajský úřad",
+"Ano, vždy",
+"Ano, na žádost rodiče",
+"Ano, se souhlasem školské rady"
+],
+"vysvetleni": "Proti rozhodnutí ředitele se odvolává ke krajskému úřadu."
+},
+{
+"tema": 28,
+"otazka": "Kde se má stížnost řešit nejdřív?",
+"moznosti": [
+"Ve škole (ředitel)",
+"Na MŠMT",
+"U ombudsmana",
+"U soudu"
+],
+"vysvetleni": "Nejprve škola; na kraj nebo ČŠI až poté. Kraj stížnost obvykle postoupí škole."
+},
+{
+"tema": 29,
+"otazka": "Co je podmínkou, aby škola mohla vykonávat činnost?",
+"moznosti": [
+"Zápis do rejstříku škol a školských zařízení",
+"Souhlas ČŠI",
+"Akreditace NPI",
+"Výpis z obchodního rejstříku"
+],
+"vysvetleni": "Zápis do rejstříku je podmínkou činnosti (ŠZ § 141 a násl.)."
+},
+{
+"tema": 29,
+"otazka": "V jaké právní formě může obec zřídit školu?",
+"moznosti": [
+"Jako příspěvkovou organizaci nebo školskou právnickou osobu",
+"Jen jako s. r. o.",
+"Jako organizační složku státu",
+"Jako spolek"
+],
+"vysvetleni": "ŠZ § 8: obce a kraje – příspěvková organizace nebo ŠPO."
+},
+{
+"tema": 29,
+"otazka": "Kdo vede rejstřík škol zřizovaných obcemi, kraji a soukromými zřizovateli?",
+"moznosti": [
+"Krajský úřad",
+"MŠMT",
+"ČŠI",
+"Obecní úřad"
+],
+"vysvetleni": "Rejstřík vede KÚ; u škol zřizovaných ministerstvy a církvemi MŠMT."
+},
+{
+"tema": 30,
+"otazka": "Na jakém základě lze zaměstnance vyslat na pracovní cestu?",
+"moznosti": [
+"Na základě dohody (může být obecně ve smlouvě)",
+"Jednostranným příkazem ředitele",
+"Jen se souhlasem odborů",
+"Jen písemným rozhodnutím zřizovatele"
+],
+"vysvetleni": "ZP § 42 – vyslání jen po dohodě; obecný souhlas lze dát do smlouvy."
+},
+{
+"tema": 30,
+"otazka": "Smí ředitel vzít žáky na soutěž svým soukromým autem?",
+"moznosti": [
+"Ne, děti do soukromého auta nepatří",
+"Ano, s písemným souhlasem rodičů vždy",
+"Ano, má-li havarijní pojištění",
+"Ano, do 50 km"
+],
+"vysvetleni": "Lektorka: odpovědnost má vždy škola a pojišťovna může odmítnout plnit; svoz řešit smlouvou o přepravě."
+},
+{
+"tema": 30,
+"otazka": "Do kdy má zaměstnanec vyúčtovat pracovní cestu?",
+"moznosti": [
+"Do 10 pracovních dnů po návratu",
+"Do 3 dnů",
+"Do konce měsíce",
+"Do 30 dnů"
+],
+"vysvetleni": "Vyúčtování do 10 pracovních dnů; zaměstnavatel pak do 10 dnů zaplatí."
+},
+{
+"tema": 31,
+"otazka": "Kolik činí v roce 2026 základní náhrada za 1 km osobním autem?",
+"moznosti": [
+"5,90 Kč",
+"5,20 Kč",
+"4,70 Kč",
+"6,90 Kč"
+],
+"vysvetleni": "Vyhláška 573/2025 Sb.: 5,90 Kč/km (+ náhrada za pohonné hmoty)."
+},
+{
+"tema": 31,
+"otazka": "Má zaměstnanec nárok na náhradu za ubytování, které škola zaplatila na fakturu?",
+"moznosti": [
+"Ne, výdaj mu nevznikl",
+"Ano, vždy",
+"Ano, polovinu",
+"Ano, paušálně 500 Kč"
+],
+"vysvetleni": "Náhrada se poskytuje jen za výdaj, který zaměstnanec skutečně měl."
+},
+{
+"tema": 31,
+"otazka": "Na kolik se krátí stravné při cestě 5–12 hodin, dostal-li zaměstnanec bezplatný oběd?",
+"moznosti": [
+"O 70 % (zbývá 30 %)",
+"O 25 %",
+"O 100 %",
+"Nekrátí se"
+],
+"vysvetleni": "U cesty 5–12 h se za jedno bezplatné jídlo krátí o 70 %."
+},
+{
+"tema": 31,
+"otazka": "Které NENÍ cestovní náhradou?",
+"moznosti": [
+"Příplatek za vedení",
+"Jízdní výdaje",
+"Stravné",
+"Nutné vedlejší výdaje"
+],
+"vysvetleni": "Náhrady: jízdní výdaje, (návštěva rodiny), ubytování, stravné, nutné vedlejší výdaje."
+},
+{
+"tema": 32,
+"otazka": "Kdo dostává plat a kdo mzdu?",
+"moznosti": [
+"Plat zaměstnanci veřejných škol, mzdu zaměstnanci soukromých škol",
+"Plat pedagogové, mzdu nepedagogové",
+"Mzdu vedoucí, plat ostatní",
+"Je to totéž"
+],
+"vysvetleni": "Plat: ZP § 109 odst. 3 (stát, kraje, obce, příspěvkové organizace). Mzda: soukromý sektor."
+},
+{
+"tema": 32,
+"otazka": "Kolik činí minimální mzda v roce 2027?",
+"moznosti": [
+"24 900 Kč",
+"22 400 Kč",
+"20 800 Kč",
+"26 900 Kč"
+],
+"vysvetleni": "2026: 22 400 Kč; od 1. 1. 2027: 24 900 Kč."
+},
+{
+"tema": 32,
+"otazka": "Co platí pro soukromé školy po zrušení zaručené mzdy?",
+"moznosti": [
+"Jsou vázány jen minimální mzdou",
+"Musí platit podle platových tabulek",
+"Musí platit zaručenou mzdu",
+"Mzdu schvaluje KÚ"
+],
+"vysvetleni": "Zaručená mzda byla zrušena; zaručený plat ve veřejném sektoru zůstal."
+},
+{
+"tema": 32,
+"otazka": "Jak se nazývá odměňování za práci na dohodu?",
+"moznosti": [
+"Odměna z dohody",
+"Plat",
+"Mzda",
+"Honorář podle autorského zákona"
+],
+"vysvetleni": "U DPP a DPČ jde o odměnu z dohody."
+},
+{
+"tema": 33,
+"otazka": "Podle čeho se zařazuje do platové třídy?",
+"moznosti": [
+"Podle nejnáročnější práce, kterou zaměstnanec vykonává nebo řídí a kontroluje",
+"Podle délky praxe",
+"Podle titulu",
+"Podle věku"
+],
+"vysvetleni": "Třída = katalog prací (nejnáročnější práce); stupeň = délka započitatelné praxe."
+},
+{
+"tema": 33,
+"otazka": "Podle čeho se určuje platový stupeň?",
+"moznosti": [
+"Podle délky započitatelné praxe",
+"Podle hodnocení ředitele",
+"Podle počtu žáků",
+"Podle platové třídy"
+],
+"vysvetleni": "Platový stupeň = započitatelná praxe."
+},
+{
+"tema": 33,
+"otazka": "Co se změnilo od 1. 1. 2025 u započítávání péče o dítě do praxe?",
+"moznosti": [
+"Byl zrušen limit 6 let – započítá se celá doba",
+"Přestala se započítávat",
+"Započítá se jen polovina",
+"Započítá se jen do 3 let věku dítěte"
+],
+"vysvetleni": "NV 466/2024: odstraněn limit 6 let pro péči o dítě."
+},
+{
+"tema": 33,
+"otazka": "Do které třídy patří ředitel ZŠ, který řídí výchovného poradce (13. třída)?",
+"moznosti": [
+"Do 13. třídy",
+"Do 12. třídy",
+"Do 14. třídy",
+"Do 11. třídy"
+],
+"vysvetleni": "Rozhoduje i práce, kterou řídí a kontroluje."
+},
+{
+"tema": 34,
+"otazka": "Které nařízení vlády obsahuje katalog prací?",
+"moznosti": [
+"NV 222/2010 Sb.",
+"NV 341/2017 Sb.",
+"NV 75/2005 Sb.",
+"NV 211/2010 Sb."
+],
+"vysvetleni": "Katalog prací ve veřejných službách a správě = NV 222/2010."
+},
+{
+"tema": 34,
+"otazka": "Kdo od roku 2026 financuje platy nepedagogických pracovníků regionálních škol?",
+"moznosti": [
+"Zřizovatel",
+"Stát přes MŠMT",
+"Krajský úřad z rezervy",
+"ČŠI"
+],
+"vysvetleni": "Velká novela ŠZ: nepedagogy platí zřizovatel, pedagogy stát."
+},
+{
+"tema": 34,
+"otazka": "V jaké platové třídě je většina učitelů ZŠ?",
+"moznosti": [
+"Ve 12.",
+"V 9.",
+"Ve 14.",
+"V 10."
+],
+"vysvetleni": "Začínající 11., většina 12., výchovní poradci a jejich nadřízení 13."
+},
+{
+"tema": 35,
+"otazka": "Kdo platí prvních 14 dní dočasné pracovní neschopnosti?",
+"moznosti": [
+"Zaměstnavatel (náhrada platu), od 15. dne OSSZ",
+"OSSZ od 1. dne",
+"Zdravotní pojišťovna",
+"Zaměstnanec sám"
+],
+"vysvetleni": "Prvních 14 kalendářních dnů náhrada od zaměstnavatele, pak nemocenské."
+},
+{
+"tema": 35,
+"otazka": "Kolik pracovních dnů volna dostane zaměstnanec na přípravu a vykonání státní závěrečné zkoušky (studium v zájmu zaměstnavatele)?",
+"moznosti": [
+"40 pracovních dnů",
+"10 pracovních dnů",
+"2 pracovní dny",
+"5 pracovních dnů"
+],
+"vysvetleni": "ZP § 232: 2 dny na zkoušku, 10 dnů na závěrečnou práci, 40 dnů na SZZ."
+},
+{
+"tema": 35,
+"otazka": "Může zaměstnavatel nařídit neplacené volno?",
+"moznosti": [
+"Ne, jen na žádost zaměstnance",
+"Ano, když nemá práci",
+"Ano, o prázdninách",
+"Ano, max. 5 dní ročně"
+],
+"vysvetleni": "Nemá-li práci, jde o překážku na straně zaměstnavatele s náhradou."
+},
+{
+"tema": 35,
+"otazka": "Kolik volna dostane vedoucí dětského tábora a kolik z toho je placeno?",
+"moznosti": [
+"Až 3 týdny, z toho 1 týden s náhradou",
+"2 týdny, vše placeno",
+"1 týden, neplacený",
+"5 dní placeno"
+],
+"vysvetleni": "ZP § 203 odst. 2 písm. h), § 203a; zaměstnavatel může odmítnout pro vážné provozní důvody."
+},
+{
+"tema": 35,
+"otazka": "Kolik týdnů trvá mateřská dovolená při narození jednoho dítěte?",
+"moznosti": [
+"28 týdnů",
+"37 týdnů",
+"22 týdnů",
+"52 týdnů"
+],
+"vysvetleni": "28 týdnů, při porodu dvou a více dětí 37 týdnů."
+},
+{
+"tema": 36,
+"otazka": "Který zákon upravuje poskytování informací veřejnými institucemi?",
+"moznosti": [
+"Zákon 106/1999 Sb.",
+"Zákon 110/2019 Sb.",
+"Zákon 500/2004 Sb.",
+"Zákon 340/2015 Sb."
+],
+"vysvetleni": "106/1999 o svobodném přístupu k informacím; 340/2015 je registr smluv."
+},
+{
+"tema": 36,
+"otazka": "Do kdy musí škola vyzvat žadatele k doplnění neúplné žádosti o informace?",
+"moznosti": [
+"Do 7 dnů; žadatel má na doplnění 30 dnů",
+"Do 15 dnů; žadatel 15 dnů",
+"Do 3 dnů; žadatel 7 dnů",
+"Do 30 dnů; žadatel 60 dnů"
+],
+"vysvetleni": "Nedoplní-li žadatel do 30 dnů, žádost se odloží."
+},
+{
+"tema": 36,
+"otazka": "Jaká je základní lhůta pro vyřízení žádosti podle zákona 106/1999?",
+"moznosti": [
+"15 dnů (lze prodloužit o 10 dnů)",
+"30 dnů",
+"60 dnů",
+"3 pracovní dny"
+],
+"vysvetleni": "15 dnů od přijetí, z vážných důvodů prodloužení max. o 10 dnů."
+},
+{
+"tema": 36,
+"otazka": "Je obchodním tajemstvím jednotková cena zeleniny ve smlouvě školy s dodavatelem?",
+"moznosti": [
+"Ne, soudy to u veřejných institucí odmítly",
+"Ano, vždy",
+"Ano, pokud je to ve smlouvě",
+"Rozhoduje dodavatel"
+],
+"vysvetleni": "Lektorka: brněnské školy musely faktury a dodací listy vydat."
+},
+{
+"tema": 37,
+"otazka": "S kterou institucí spolupracuje škola v oblasti nemocenského a důchodového pojištění?",
+"moznosti": [
+"S okresní správou sociálního zabezpečení (ČSSZ)",
+"S úřadem práce",
+"Se zdravotní pojišťovnou",
+"S finančním úřadem"
+],
+"vysvetleni": "Příslušná OSSZ podle sídla zaměstnavatele nebo mzdové účtárny."
+},
+{
+"tema": 37,
+"otazka": "Který zákon upravuje nemocenské pojištění?",
+"moznosti": [
+"Zákon 187/2006 Sb.",
+"Zákon 155/1995 Sb.",
+"Zákon 589/1992 Sb.",
+"Zákon 48/1997 Sb."
+],
+"vysvetleni": "187/2006 nemocenské, 155/1995 důchodové, 589/1992 pojistné na sociální zabezpečení."
+},
+{
+"tema": 37,
+"otazka": "Může zaměstnanec souběžně pobírat plat a řádný starobní důchod?",
+"moznosti": [
+"Ano",
+"Ne, důchod se pozastaví",
+"Jen do 12 měsíců",
+"Jen u DPP"
+],
+"vysvetleni": "Řádný starobní důchod lze pobírat souběžně s platem; předčasný se při zaměstnání pozastaví."
+},
+{
+"tema": 38,
+"otazka": "Kdy má nový zaměstnanec projít vstupním školením BOZP?",
+"moznosti": [
+"Hned první den, před zahájením práce",
+"Do konce zkušební doby",
+"Na nejbližším hromadném školení",
+"Do 30 dnů"
+],
+"vysvetleni": "Lektorka: nejdřív smlouva, pak školení, teprve potom práce."
+},
+{
+"tema": 38,
+"otazka": "Kdo hradí osobní ochranné pracovní prostředky?",
+"moznosti": [
+"Zaměstnavatel, bezplatně od prvního dne",
+"Zaměstnanec, proplatí se po zkušební době",
+"Napůl",
+"Zaměstnanec"
+],
+"vysvetleni": "ZP § 104 – OOPP poskytuje zaměstnavatel bezplatně."
+},
+{
+"tema": 38,
+"otazka": "Kam se zapisují úrazy zaměstnanců?",
+"moznosti": [
+"Do samostatné knihy úrazů zaměstnanců, odděleně od žáků",
+"Do knihy úrazů žáků",
+"Do třídní knihy",
+"Nezapisují se, jen se hlásí"
+],
+"vysvetleni": "Evidence úrazů zaměstnanců a žáků musí být oddělená; zapisuje se i drobné poranění."
+},
+{
+"tema": 38,
+"otazka": "Lze v areálu školy zřídit kuřárnu pro zaměstnance?",
+"moznosti": [
+"Ne, kouření (i e-cigaret) je zakázáno v celém areálu",
+"Ano, venku",
+"Ano, se souhlasem školské rady",
+"Ano, ve sklepě"
+],
+"vysvetleni": "Zákon o ochraně zdraví před škodlivými účinky návykových látek."
+},
+{
+"tema": 39,
+"otazka": "Který dokument vydává školské zařízení místo školního řádu?",
+"moznosti": [
+"Vnitřní řád",
+"Provozní řád",
+"Organizační řád",
+"Pracovní řád"
+],
+"vysvetleni": "ŠZ § 30: škola – školní řád, školské zařízení – vnitřní řád."
+},
+{
+"tema": 39,
+"otazka": "Podle kterého zákona se vydává provozní řád a kdo ho kontroluje?",
+"moznosti": [
+"Zákon 258/2000 o ochraně veřejného zdraví; kontroluje KHS",
+"Školský zákon; kontroluje ČŠI",
+"Zákoník práce; kontroluje inspektorát práce",
+"Zákon 106/1999; kontroluje KÚ"
+],
+"vysvetleni": "Provozní řád (hygienický režim) – § 7 zákona 258/2000."
+},
+{
+"tema": 39,
+"otazka": "Kdo schvaluje školní řád?",
+"moznosti": [
+"Školská rada",
+"Pedagogická rada",
+"Zřizovatel",
+"ČŠI"
+],
+"vysvetleni": "Školní řád vydává ředitel a schvaluje školská rada (§ 168)."
+},
+{
+"tema": 39,
+"otazka": "Která vyhláška nahradila od 1. 7. 2024 hygienickou vyhlášku 410/2005 Sb.?",
+"moznosti": [
+"Vyhláška 160/2024 Sb.",
+"Vyhláška 306/2025 Sb.",
+"Vyhláška 64/2005 Sb.",
+"Vyhláška 107/2005 Sb."
+],
+"vysvetleni": "160/2024 – hygienické požadavky na prostory a provoz škol a dětských skupin."
+},
+{
+"tema": 40,
+"otazka": "Který typ zařízení školního stravování NEMUSÍ mít pevnou provozovnu?",
+"moznosti": [
+"Výdejna lesní mateřské školy",
+"Školní jídelna-výdejna",
+"Školní jídelna-vývařovna",
+"Školní jídelna"
+],
+"vysvetleni": "4 typy: školní jídelna, vývařovna, výdejna, výdejna lesní MŠ (bez pevné provozovny)."
+},
+{
+"tema": 40,
+"otazka": "Jak se nazývá stravování zaměstnanců ve školní jídelně?",
+"moznosti": [
+"Závodní stravování",
+"Školní stravování",
+"Doplňkové stravování",
+"Hostinská činnost"
+],
+"vysvetleni": "Školní stravování je jen pro děti a žáky."
+},
+{
+"tema": 40,
+"otazka": "Co potřebuje ZŠ, aby mohla poskytovat svačiny?",
+"moznosti": [
+"Doplňkovou činnost ve zřizovací listině",
+"Souhlas ČŠI",
+"Souhlas KHS",
+"Rozhodnutí MŠMT"
+],
+"vysvetleni": "Svačiny na ZŠ nejsou hlavní činností – musí je umožňovat zřizovací listina."
+},
+{
+"tema": 40,
+"otazka": "Která vyhláška upravuje školní stravování?",
+"moznosti": [
+"Vyhláška 107/2005 Sb.",
+"Vyhláška 84/2005 Sb.",
+"Vyhláška 14/2005 Sb.",
+"Vyhláška 160/2024 Sb."
+],
+"vysvetleni": "107/2005 školní stravování; 84/2005 závodní stravování."
+},
+{
+"tema": 41,
+"otazka": "Kdo je ve škole správcem osobních údajů?",
+"moznosti": [
+"Škola",
+"Pověřenec",
+"Dodavatel informačního systému",
+"Úřad pro ochranu osobních údajů"
+],
+"vysvetleni": "Správce určuje účel a odpovídá; zpracovatel zpracovává pro něj na základě smlouvy."
+},
+{
+"tema": 41,
+"otazka": "Do kdy se hlásí závažné porušení zabezpečení osobních údajů ÚOOÚ?",
+"moznosti": [
+"Do 72 hodin",
+"Do 24 hodin",
+"Do 7 dnů",
+"Do 30 dnů"
+],
+"vysvetleni": "GDPR čl. 33 – do 72 hodin od zjištění."
+},
+{
+"tema": 41,
+"otazka": "Který údaj patří do zvláštní kategorie (citlivé údaje)?",
+"moznosti": [
+"Zdravotní stav žáka",
+"Jméno a adresa",
+"Známky na vysvědčení",
+"Telefon zákonného zástupce"
+],
+"vysvetleni": "Citlivé: zdraví, náboženství, etnicita, biometrie atd. (GDPR čl. 9)."
+},
+{
+"tema": 41,
+"otazka": "Má škola zakládat kopii výpisu z rejstříku trestů do osobního spisu zaměstnance?",
+"moznosti": [
+"Ne, jen zápis o ověření (kdo, kdy, výsledek)",
+"Ano, vždy",
+"Ano, na 5 let",
+"Jen u ředitele"
+],
+"vysvetleni": "Lektorka: uchování kopie je v rozporu s GDPR."
+},
+{
+"tema": 41,
+"otazka": "Je pro vedení školní matriky potřeba souhlas rodičů?",
+"moznosti": [
+"Ne, povinnost stanoví zákon",
+"Ano, písemný",
+"Ano, na každý rok",
+"Jen u nezletilých"
+],
+"vysvetleni": "Souhlas se nežádá tam, kde je jiný právní titul (zákon)."
+},
+{
+"tema": 42,
+"otazka": "Kdo vydává ŠVP?",
+"moznosti": [
+"Ředitel školy",
+"MŠMT",
+"Školská rada",
+"Zřizovatel"
+],
+"vysvetleni": "ŠVP vydává ředitel v souladu s RVP (ŠZ § 5)."
+},
+{
+"tema": 42,
+"otazka": "Jak musí být ŠVP zpřístupněn veřejnosti?",
+"moznosti": [
+"Způsobem umožňujícím dálkový přístup",
+"Jen na nástěnce",
+"Na vyžádání u ředitele",
+"Nemusí být zveřejněn"
+],
+"vysvetleni": "ŠVP se zveřejňuje dálkově (web)."
+},
+{
+"tema": 42,
+"otazka": "Jaká je role školské rady k ŠVP?",
+"moznosti": [
+"Vyjadřuje se k němu",
+"Schvaluje ho",
+"Vydává ho",
+"Nemá žádnou"
+],
+"vysvetleni": "Školská rada se k ŠVP jen vyjadřuje (§ 168)."
+},
+{
+"tema": 43,
+"otazka": "Jak je složena školská rada?",
+"moznosti": [
+"Třetina zřizovatel, třetina zákonní zástupci a zletilí žáci, třetina pedagogové",
+"Polovina pedagogové, polovina rodiče",
+"Jen pedagogové",
+"Ředitel a zřizovatel"
+],
+"vysvetleni": "ŠZ § 167 – tři třetiny; ředitel není členem."
+},
+{
+"tema": 43,
+"otazka": "Jak dlouhé je funkční období člena školské rady?",
+"moznosti": [
+"3 roky",
+"5 let",
+"4 roky",
+"6 let"
+],
+"vysvetleni": "Funkční období je 3 roky, rada se schází min. 2× ročně."
+},
+{
+"tema": 43,
+"otazka": "Co školská rada SCHVALUJE?",
+"moznosti": [
+"Výroční zprávu, školní řád a pravidla hodnocení",
+"ŠVP",
+"Rozpočet školy",
+"Jmenování zástupce ředitele"
+],
+"vysvetleni": "K ŠVP se jen vyjadřuje; schvaluje výroční zprávu, školní řád, pravidla hodnocení."
+},
+{
+"tema": 43,
+"otazka": "Kdo od 1. 1. 2026 vydává volební řád školské rady?",
+"moznosti": [
+"Zřizovatel",
+"Ředitel",
+"Krajský úřad",
+"Pedagogická rada"
+],
+"vysvetleni": "Novela 267/2025: volební řád vydává zřizovatel, volby zajišťuje ředitel."
+},
+{
+"tema": 44,
+"otazka": "Na kterém ustanovení se opírá odpovědnost ředitele za úroveň vzdělávání (a tím kontrola)?",
+"moznosti": [
+"ŠZ § 164 odst. 1",
+"ŠZ § 30",
+"ŠZ § 12",
+"ZoPP § 3"
+],
+"vysvetleni": "Ředitel odpovídá za odbornou a pedagogickou úroveň vzdělávání."
+},
+{
+"tema": 44,
+"otazka": "Jaké jsou fáze hospitace?",
+"moznosti": [
+"Příprava, pozorování, rozhovor, závěry",
+"Plán, kontrola, sankce",
+"Pozorování a hodnocení známkou",
+"Přihlášení, test, výsledek"
+],
+"vysvetleni": "4 fáze; hospitace má kontrolní i rozvojovou funkci."
+},
+{
+"tema": 45,
+"otazka": "Co jsou podle Herzberga hygienické faktory?",
+"moznosti": [
+"Faktory, jejichž nedostatek vyvolá nespokojenost, ale samy nemotivují (např. plat, podmínky)",
+"Faktory, které nejvíc motivují",
+"Pravidla hygieny na pracovišti",
+"Potřeby seberealizace"
+],
+"vysvetleni": "Herzberg: hygienické faktory vs. motivátory (uznání, odpovědnost, růst)."
+},
+{
+"tema": 45,
+"otazka": "Co je nejvyšší potřebou v Maslowově pyramidě?",
+"moznosti": [
+"Seberealizace",
+"Bezpečí",
+"Fyziologické potřeby",
+"Sounáležitost"
+],
+"vysvetleni": "Fyziologické → bezpečí → sounáležitost → uznání → seberealizace."
+},
+{
+"tema": 46,
+"otazka": "Které ustanovení ŠZ upravuje vlastní hodnocení školy?",
+"moznosti": [
+"§ 12",
+"§ 5",
+"§ 174",
+"§ 30"
+],
+"vysvetleni": "ŠZ § 12 – vlastní hodnocení školy a hodnocení ČŠI."
+},
+{
+"tema": 46,
+"otazka": "Čím je vlastní hodnocení školy?",
+"moznosti": [
+"Podkladem pro výroční zprávu",
+"Dokumentem schvalovaným ČŠI",
+"Součástí školního řádu",
+"Přílohou rozpočtu"
+],
+"vysvetleni": "Vlastní hodnocení je podklad výroční zprávy; externí hodnocení provádí ČŠI."
+},
+{
+"tema": 47,
+"otazka": "K jakému datu se zpracovává výkaz P1c-01?",
+"moznosti": [
+"K 30. 9.",
+"K 31. 12.",
+"K 1. 9.",
+"K 30. 6."
+],
+"vysvetleni": "P1c-01 k 30. 9. je podkladem pro prostředky na platy pedagogů."
+},
+{
+"tema": 47,
+"otazka": "Kdo rozepisuje prostředky státního rozpočtu školám zřizovaným obcemi a kraji?",
+"moznosti": [
+"Krajský úřad",
+"ČŠI",
+"Zřizovatel",
+"MŠMT přímo škole"
+],
+"vysvetleni": "KÚ provádí rozpis podle normativů a PHmax."
+},
+{
+"tema": 47,
+"otazka": "Na kolik procent průměrné mzdy má podle ŠZ nejméně dosahovat průměrný plat učitele?",
+"moznosti": [
+"130 %",
+"100 %",
+"150 %",
+"120 %"
+],
+"vysvetleni": "ŠZ § 161c odst. 5 – min. 130 % průměrné mzdy."
+},
+{
+"tema": 48,
+"otazka": "Jaký je rozdíl mezi výdajem a nákladem?",
+"moznosti": [
+"Výdaj je úbytek peněz, náklad je spotřeba v daném období",
+"Je to totéž",
+"Náklad je úbytek peněz, výdaj spotřeba",
+"Výdaj je jen investiční"
+],
+"vysvetleni": "Např. předplatné zaplacené předem je výdaj letos, náklad příští rok."
+},
+{
+"tema": 48,
+"otazka": "Jak se počítá výsledek hospodaření?",
+"moznosti": [
+"Výnosy minus náklady",
+"Příjmy minus výdaje",
+"Výnosy minus výdaje",
+"Příjmy minus náklady"
+],
+"vysvetleni": "Výsledek hospodaření = výnosy − náklady (akruální princip)."
+},
+{
+"tema": 48,
+"otazka": "Kdo hradí provozní náklady školy zřizované obcí?",
+"moznosti": [
+"Zřizovatel",
+"Stát",
+"Krajský úřad",
+"Rodiče"
+],
+"vysvetleni": "Provoz platí zřizovatel; od 2026 i platy nepedagogů a ONIV."
+},
+{
+"tema": 49,
+"otazka": "Čím se vyznačuje účtování zásob způsobem A?",
+"moznosti": [
+"Průběžná evidence na skladu (112), výdej do spotřeby (501)",
+"Nákup rovnou do spotřeby",
+"Zásoby se neúčtují",
+"Jen inventura k 31. 12."
+],
+"vysvetleni": "A = průběžně přes sklad; B = rovnou do spotřeby, na konci roku inventurou zpět na sklad."
+},
+{
+"tema": 49,
+"otazka": "Který český účetní standard upravuje zásoby?",
+"moznosti": [
+"ČÚS 707",
+"ČÚS 701",
+"ČÚS 709",
+"ČÚS 710"
+],
+"vysvetleni": "ČÚS 707 Zásoby; způsob účtování určí vnitřní směrnice."
+},
+{
+"tema": 50,
+"otazka": "Který zákon upravuje inventarizaci majetku a závazků?",
+"moznosti": [
+"Zákon o účetnictví (§ 29–30)",
+"Školský zákon",
+"Zákon o rozpočtových pravidlech",
+"Občanský zákoník"
+],
+"vysvetleni": "Zákon 563/1991 o účetnictví § 29–30 a vyhláška 270/2010."
+},
+{
+"tema": 50,
+"otazka": "Kdo nesmí být členem inventarizační komise?",
+"moznosti": [
+"Zaměstnanec hmotně odpovědný za inventarizovaný majetek",
+"Zástupce ředitele",
+"Účetní",
+"Pedagog"
+],
+"vysvetleni": "Člen komise nesmí inventarizovat to, za co sám hmotně odpovídá."
+},
+{
+"tema": 50,
+"otazka": "Jaký je rozdíl mezi fyzickou a dokladovou inventurou?",
+"moznosti": [
+"Fyzická = přepočet, převážení; dokladová = ověření podle dokladů (např. pohledávky)",
+"Žádný",
+"Fyzická se dělá jen u peněz",
+"Dokladová se dělá jen v MŠ"
+],
+"vysvetleni": "Fyzicky se inventarizuje hmotný majetek, dokladově závazky, pohledávky apod."
+},
+{
+"tema": 51,
+"otazka": "Který zákon od 1. 1. 2027 nahrazuje zákon 320/2001 o finanční kontrole?",
+"moznosti": [
+"Zákon 231/2025 Sb. o řízení a kontrole veřejných financí",
+"Zákon 563/1991 Sb.",
+"Zákon 250/2000 Sb.",
+"Zákon 340/2015 Sb."
+],
+"vysvetleni": "Od 2027 zákon 231/2025 – povinný vnitřní předpis o řídící kontrole."
+},
+{
+"tema": 51,
+"otazka": "Kdo v řídící kontrole schvaluje operaci před jejím vznikem?",
+"moznosti": [
+"Příkazce operace a správce rozpočtu",
+"Školník",
+"Předseda školské rady",
+"ČŠI"
+],
+"vysvetleni": "Předběžná řídící kontrola: příkazce operace, správce rozpočtu, hlavní účetní."
+},
+{
+"tema": 51,
+"otazka": "Jak dlouho se archivuje účetní závěrka?",
+"moznosti": [
+"10 let",
+"5 let",
+"3 roky",
+"1 rok"
+],
+"vysvetleni": "Účetní závěrka a výroční zpráva 10 let, účetní doklady 5 let (zákon o účetnictví § 31)."
+}
+]
